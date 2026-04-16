@@ -1,4 +1,6 @@
-## Hi! My name is Julia, and I am a UCI student studying Human-Computer Interaction.
+## Hey, I'm Julia!
+
+I am a 3rd year UCI student studying Informatics, with a specialization in Human-Computer Interaction.
 
 👩‍💻 I'm currently working as a Visual & UX Design Intern at Golden Hippo. I also work as a UI/UX Intern for the Alec Glasser Center for the Power of Music and Social Change, here at UCI!
 🌱 I am most interested in User Experience (UX) Design, Visual Design, Digital Customer Experience, and Learning Experience Design.
